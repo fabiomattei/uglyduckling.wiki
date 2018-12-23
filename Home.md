@@ -1,4 +1,5 @@
 # Ugly Duckling docs
+I encourage the visitors to read the [[Link Text|Basic-ideas-behind-the-project]] [basic ideas behind the project](https://github.com/fabiomattei/uglyduckling/wiki/Basic-ideas-behind-the-project) and then to proceed with the documentation.
 
 ## Administration panel
 The administration panel allows the node administration user to manage users, to activate or deactivate sections of the software.
