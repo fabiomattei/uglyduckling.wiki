@@ -1,6 +1,7 @@
 If you think about it, the dashboard is only a container.
 
-`
+```
+#!json
 { 
   "name": "managermaindashboard",
   "metadata": { "type":"dashboard", "version": "1" },
@@ -15,4 +16,4 @@ If you think about it, the dashboard is only a container.
     { "title":"Export a report", "resource":"requestexportv1", "row":"2", "width":"4" }
   ]
 }
-`
+```
