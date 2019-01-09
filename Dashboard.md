@@ -5,7 +5,6 @@ A dashboard Resource basically contains just the data to allow the user to arran
 You do that writing a block like this:
 
 ```
-#!json
 { "title":"New request", "resource":"newformrequestv1", "row":"2", "width":"4" }
 ```
 
@@ -14,7 +13,6 @@ This allows you to put a block in a dashboard grid.
 A complete example of a dashboard is the following:
 
 ```
-#!json
 { 
   "name": "managermaindashboard",
   "metadata": { "type":"dashboard", "version": "1" },
