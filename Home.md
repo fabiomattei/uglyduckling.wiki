@@ -4,6 +4,8 @@ I encourage the visitors to read the [[basic ideas behind the project|Basic-idea
 ## Administration panel
 The administration panel allows the node administration user to manage users, to activate or deactivate sections of the software.
 
+* [[Dashboard|Dashboard]]
+
 ## How to create management software
 Basic features in order to create the usual CRUD pages, search pages, handsome table pages, pdf exports or xls exports.
 
